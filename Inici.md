@@ -1,2 +1,0 @@
-# PRÀCTICA DEL PACMAN
-
