@@ -1,0 +1,1 @@
+# Funcionament del formulari
